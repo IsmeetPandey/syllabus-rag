@@ -1,0 +1,218 @@
+[
+  {
+    "question": "How do I find the rank of a matrix using normal form?",
+    "expected_id": "maths-i-m5-rank-of-a-matrix-and-normal-form"
+  },
+  {
+    "question": "When is a system of linear equations consistent for lambda and mu values?",
+    "expected_id": "maths-i-m5-consistency-of-linear-equations"
+  },
+  {
+    "question": "What is the Newton-Raphson iteration formula for finding a root?",
+    "expected_id": "maths-i-m6-newton-raphson-method"
+  },
+  {
+    "question": "Difference between Gauss-Seidel and Gauss-Jacobi iteration",
+    "expected_id": "maths-i-m6-gauss-seidel-and-gauss-jacobi-iteration"
+  },
+  {
+    "question": "How to test maxima minima of two variables with second derivatives?",
+    "expected_id": "maths-i-m4-maxima-and-minima-of-two-variables"
+  },
+  {
+    "question": "Leibnitz theorem for nth derivative of a product",
+    "expected_id": "maths-i-m4-nth-derivative-and-leibnitz-theorem"
+  },
+  {
+    "question": "Euler theorem for homogeneous functions",
+    "expected_id": "maths-i-m3-euler-theorem-for-homogeneous-functions"
+  },
+  {
+    "question": "How does a helium neon laser produce a coherent beam?",
+    "expected_id": "physics-i-m1-he-ne-laser"
+  },
+  {
+    "question": "What is numerical aperture and acceptance angle of an optical fibre?",
+    "expected_id": "physics-i-m2-optical-fibre-and-numerical-aperture"
+  },
+  {
+    "question": "Maxwell equations physical significance displacement current",
+    "expected_id": "physics-i-m4-maxwell-equations"
+  },
+  {
+    "question": "De Broglie wavelength of a moving particle",
+    "expected_id": "physics-i-m5-de-broglie-wavelength-and-matter-waves"
+  },
+  {
+    "question": "Particle in a rigid box quantised energy Schrodinger",
+    "expected_id": "physics-i-m5-schrodinger-equation-and-particle-in-a-box"
+  },
+  {
+    "question": "Where is Fermi level in intrinsic semiconductor band gap?",
+    "expected_id": "physics-i-m6-fermi-level-and-fermi-dirac-distribution"
+  },
+  {
+    "question": "Dulong formula calorific value of fuel",
+    "expected_id": "chemistry-i-m1-calorific-value-and-dulong-formula"
+  },
+  {
+    "question": "Cathodic protection sacrificial anode pipeline corrosion",
+    "expected_id": "chemistry-i-m2-cathodic-protection"
+  },
+  {
+    "question": "Gibbs phase rule degrees of freedom components phases",
+    "expected_id": "chemistry-i-m3-gibbs-phase-rule"
+  },
+  {
+    "question": "Number average and weight average molecular weight polydispersity",
+    "expected_id": "chemistry-i-m4-polymer-molecular-weight-and-polydispersity"
+  },
+  {
+    "question": "Biodiesel transesterification green synthesis advantages",
+    "expected_id": "chemistry-i-m6-green-synthesis-and-biodiesel"
+  },
+  {
+    "question": "Beam support reactions uniformly distributed load equilibrium",
+    "expected_id": "mechanics-m3-beam-support-reactions"
+  },
+  {
+    "question": "Angle of friction equals angle of repose impending motion",
+    "expected_id": "mechanics-m3-friction-and-impending-motion"
+  },
+  {
+    "question": "Instantaneous centre of rotation angular velocity mechanism",
+    "expected_id": "mechanics-m4-instantaneous-centre-of-rotation"
+  },
+  {
+    "question": "Coefficient of restitution direct central impact",
+    "expected_id": "mechanics-m5-impact-and-coefficient-of-restitution"
+  },
+  {
+    "question": "Thevenin equivalent voltage resistance load network",
+    "expected_id": "beee-m1-thevenin-and-norton-theorems"
+  },
+  {
+    "question": "Three phase star connection line voltage phase voltage power",
+    "expected_id": "beee-m2-three-phase-star-connection-and-resonance"
+  },
+  {
+    "question": "Why single phase induction motor is not self starting?",
+    "expected_id": "beee-m4-single-phase-induction-and-bldc-motors"
+  },
+  {
+    "question": "Zener diode voltage regulator reverse breakdown",
+    "expected_id": "beee-m5-zener-diode-and-voltage-regulator"
+  },
+  {
+    "question": "Barriers to communication noise prejudice hierarchy",
+    "expected_id": "pce-m1-barriers-to-communication"
+  },
+  {
+    "question": "SQ5R method survey question read recite",
+    "expected_id": "pce-m4-sq5r-reading-method"
+  },
+  {
+    "question": "Formal letter complete block style complaint claim",
+    "expected_id": "pce-m5-formal-letters-and-complete-block-style"
+  },
+  {
+    "question": "Five stages of team building forming storming norming",
+    "expected_id": "pce-m6-team-building-stages-and-smart-goals"
+  },
+  {
+    "question": "How do I cook biryani at home?",
+    "expected_id": null
+  },
+  {
+    "question": "Who won the cricket world cup final?",
+    "expected_id": null
+  },
+  {
+    "question": "Explain photosynthesis in plants",
+    "expected_id": null
+  },
+  {
+    "question": "How does a blockchain cryptocurrency wallet work?",
+    "expected_id": null
+  },
+  {
+    "question": "What is the capital city of France and its population?",
+    "expected_id": null
+  },
+  {
+    "question": "How to train a neural network for image classification?",
+    "expected_id": null
+  },
+  {
+    "question": "matrix ka rank kaise nikale normal form se",
+    "expected_id": "maths-i-m5-rank-of-a-matrix-and-normal-form"
+  },
+  {
+    "question": "why does iron rust in moist air",
+    "expected_id": "chemistry-i-m2-electrochemical-corrosion-and-rusting"
+  },
+  {
+    "question": "motor jo khud start nahi hota single phase",
+    "expected_id": "beee-m4-single-phase-induction-and-bldc-motors"
+  },
+  {
+    "question": "how to write a complaint letter to a company",
+    "expected_id": "pce-m5-formal-letters-and-complete-block-style"
+  },
+  {
+    "question": "light fibre me kaise travel karta hai acceptance angle",
+    "expected_id": "physics-i-m2-optical-fibre-and-numerical-aperture"
+  },
+  {
+    "question": "team ke stages aur smart goal kya hai",
+    "expected_id": "pce-m6-team-building-stages-and-smart-goals"
+  },
+  {
+    "question": "explain the solar system planets",
+    "expected_id": null
+  },
+  {
+    "question": "what is an operating system kernel",
+    "expected_id": null
+  },
+  {
+    "question": "laplace transform inverse properties",
+    "expected_id": null
+  },
+  {
+    "question": "binary search tree insertion",
+    "expected_id": null
+  },
+  {
+    "question": "what is entropy second law of thermodynamics",
+    "expected_id": null
+  },
+  {
+    "question": "photosynthesis equation in plants",
+    "expected_id": null
+  },
+  {
+    "question": "Zener",
+    "expected_id": "beee-m5-zener-diode-and-voltage-regulator"
+  },
+  {
+    "question": "SQ5R",
+    "expected_id": "pce-m4-sq5r-reading-method"
+  },
+  {
+    "question": "biodiesel",
+    "expected_id": "chemistry-i-m6-green-synthesis-and-biodiesel"
+  },
+  {
+    "question": "glass jaisa sakht polymer garam hone par rubber jaisa kyun ho jata hai",
+    "expected_id": "chemistry-i-m4-glass-transition-and-polymer-properties"
+  },
+  {
+    "question": "bijli wala current transformer me voltage kaise badalta hai",
+    "expected_id": "beee-m3-transformer-principle-and-turns-ratio"
+  },
+  {
+    "question": "beam par load aaye to support kitna force dega equilibrium se",
+    "expected_id": "mechanics-m3-beam-support-reactions"
+  }
+]
