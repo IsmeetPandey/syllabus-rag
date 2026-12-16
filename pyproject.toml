@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "syllabus-rag"
+version = "0.1.0"
+description = "Citation-grounded, refusal-aware Q&A over Semester 1 syllabus topics (hybrid BM25 + TF-IDF, stdlib only)"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Ismeet Pandey" }]
+keywords = ["rag", "retrieval-augmented-generation", "bm25", "tf-idf", "hybrid-search", "question-answering", "citations", "llm-evaluation", "information-retrieval", "education"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Education",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/IsmeetPandey/syllabus-rag"
+Repository = "https://github.com/IsmeetPandey/syllabus-rag"
+Issues = "https://github.com/IsmeetPandey/syllabus-rag/issues"
+
+[project.scripts]
+syllabus-rag = "syllabus_rag.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["syllabus_rag*"]
+
+[tool.setuptools.package-data]
+"syllabus_rag.data" = ["*.json"]
